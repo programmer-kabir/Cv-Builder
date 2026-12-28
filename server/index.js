@@ -16,6 +16,7 @@ const envOrigins = (process.env.CLIENT_URL || '')
 const allowedOrigins = new Set(
   [
     ...envOrigins,
+    'https://cv-builder-nu-bice.vercel.app',
     'http://localhost:5173',
     'http://localhost:5174',
     'http://localhost:5175',
